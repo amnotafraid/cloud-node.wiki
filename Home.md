@@ -1,5 +1,5 @@
 The magic mirror system consists of four pieces of software that work together:
-* mm-server - this is a Node API that runs on the Raspberry Pi.  It also serves the magic_mirror Angular 4 app.
+* [mm-server](https://github.com/amnotafraid/cloud-node/wiki/mm-server) - this is a Node API that runs on the Raspberry Pi.  It also serves the magic_mirror Angular 4 app.
 * magic_mirror - this is an Angular4 application that allows the user to scan a barcode of a product, take a picture and share this information
 * cloud-node - this is a Node API that runs on an AWS EC2 instance.  It also serves the mm_web_server Angular 4 app which is designed to work on the phone.
 * mm_web_app - this is an Angular4 application that can sync with the magic mirror using a 4 digit code.  This application allows a user to share photos and go to the Magento2 site.
