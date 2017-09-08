@@ -1,7 +1,9 @@
-The magic mirror system consists of four pieces of software that work together:
-* [mm-server](https://github.com/amnotafraid/cloud-node/wiki/mm-server) - this is a Node API that runs on the Raspberry Pi.  It also serves the magic_mirror Angular 4 app.
-* magic_mirror - this is an Angular4 application that allows the user to scan a barcode of a product, take a picture and share this information
-* [cloud-node](https://github.com/amnotafraid/cloud-node/wiki/cloud-node) - this is a Node API that runs on an AWS EC2 instance.  It also serves the mm_web_server Angular 4 app which is designed to work on the phone.
-* mm_web_app - this is an Angular4 application that can sync with the magic mirror using a 4 digit code.  This application allows a user to share photos and go to the Magento2 site.
+The Magic Mirror project is to create a fun shopping interface that will allow a shopper to try a product, take and share pictures, and ultimately interface with a Magento store to buy the product.  Below is an overview.  I think it looks like a map of an amusement park!
 
-![magicmirror](https://user-images.githubusercontent.com/1727761/30182363-3175fed8-93dc-11e7-8900-0524de1ae046.jpg)
+![magic mirror components ecosystem](https://user-images.githubusercontent.com/1727761/30219761-ac92f278-9482-11e7-855b-35557ebd75cf.jpg)
+
+In the upper left is the Magic Mirror.  This is a large screen that is a reflective mirror.  The shopper can see an interface in the mirror that will allow them to scan a product, take pictures of it, copy the pictures to their phone, and initiate a purchase.
+
+The pink horizontal arrow indicates syncing the Magic Mirror with a shoppers phone.  The Magic Mirror gives the user a QR code they can scan with their phone.  Alternately, there is a 4 digit code the user can enter on their phone.  This process links the phone with that shopping session.
+
+When the shopper takes pictures of the product, they can choose to send the pictures to their phone.  The pictures can then be shared on social media.  If the shopper pushes the BUY button on the Magic Mirror, a link to the Magento product page will appear on their phone.
