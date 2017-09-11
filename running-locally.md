@@ -18,7 +18,7 @@ Change the socket address for mm_web_app. In mm_web_app/src/app/shared/stateInit
 to this:
 ```
    sync_status: 'unpaired',
-   socket_url: 'localhost:4000',
+   socket_url: 'localhost.com:4000',
    }
 ```
 ## 3. Change socket address for mm_web_app  
