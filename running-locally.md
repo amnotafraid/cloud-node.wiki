@@ -1,4 +1,4 @@
-If you want to get this all running locally on your machine so you can test it, you can get cloud-node, mm_web_app, and magic_mirror all running on your local machine if you do the following:
+If you want test the interface between the mirror and the phone, you can get this running locally on your machine. To get cloud-node, mm_web_app, and magic_mirror all running on your local machine if you do the following:
 
 ## 1. Different port for mm_web_app
 Change the port for mm_web_app.  In magic_mirror/angular-cli.json, set the defaults serve port.  Like this:
