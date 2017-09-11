@@ -1,6 +1,6 @@
 If you want test the interface between the mirror and the phone, you can get this running locally on your machine. To get cloud-node, mm_web_app, and magic_mirror all running on your local machine if you do the following:
 
-## 1. Different port for mm_web_app
+## 1. Different port for magic_mirror
 Change the port for mm_web_app.  In magic_mirror/angular-cli.json, set the defaults serve port.  Like this:
 ```
   "defaults": {
@@ -8,7 +8,7 @@ Change the port for mm_web_app.  In magic_mirror/angular-cli.json, set the defau
       "port": 5000
     }, 
 ```
-## 2. Change socket address for mm_web_app  
+## 2. Change socket address for magic_mirror  
 Change the socket address for mm_web_app. In mm_web_app/src/app/shared/stateInit.ts, change from this:
 ```
    sync_status: 'unpaired',
@@ -21,18 +21,18 @@ to this:
    socket_url: 'localhost:4000',
    }
 ```
-## 3. Change socket address for magic_mirror  
-Change the socket address for magic_mirror.  In magic_mirror/src/app/shared/stateInit.ts, change from this:
+## 3. Change socket address for mm_web_app  
+Change the socket address for magic_mirror.  In mm_web_app/src/app/shared/stateInit.ts, change from this:
 ```
-   sync_status: 'unpaired',
-   socket_url: 'ec2-54-221-218-6.compute-1.amazonaws.com:4000',
-   }
+export const stateInit = { 
+  socket_url: 'ec2-54-221-218-6.compute-1.amazonaws.com:4000',
+}
 ```
 to this:
 ```
-   sync_status: 'unpaired',
-   socket_url: 'localhost:4000',
-   }
+export const stateInit = { 
+  socket_url: 'localhost.com:4000',
+}
 ```
 ## 4. Serve the magic_mirror and mm_web_app  
 You will be able to do `ng serve` in the magic_mirror directory and see the application at [http://localhost:5000/](http://localhost:5000/).
